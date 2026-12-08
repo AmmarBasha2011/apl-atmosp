@@ -1,0 +1,20 @@
+{
+  "name": "atmosp",
+  "package": "atmosp",
+  "version": "1.0.0",
+  "title": "مكتبة atmosp — مكتبة atmosp للغة APL للغة APL",
+  "description": "مكتبة atmosp للغة APL. كلمات عربية للغة APL تلف حزمة atmosp.",
+  "entry": "atmosp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "atmosp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "atmosp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-atmosp"
+}
