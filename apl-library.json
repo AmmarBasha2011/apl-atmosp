@@ -3,7 +3,7 @@
  "package": "atmosp",
  "version": "1.0.0",
  "title": "مكتبة atmosp للغة APL",
- "description": "مكتبة atmosp للغة APL. كلمات عربية للغة APL تلف حزمة atmosp.",
+ "description": "أدوات علوم الغلاف الجوي بأسماء عربية: افتراضات المعادلات وتوثيقها.",
  "entry": "atmosp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
